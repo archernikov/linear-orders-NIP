@@ -1,0 +1,19 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "NIPOrders.unstable_nip_interprets_order",
+    "NIPOrders.unstable_definable_set_has_order",
+    "NIPOrders.unstable_quotient_has_order",
+    "NIPOrders.unstable_quotient_over_imaginaries",
+    "NIPOrders.unstable_nip_ordered_quotient",
+    "NIPOrders.unstable_nip_parameter_free_order",
+    "NIPOrders.unstable_trace_inclusion"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

@@ -1,0 +1,8 @@
+Local Mathlib checkout matches tag v4.35.0
+All transitive Git pins match Mathlib's manifest.
+Module headers confirmed by Lean's parser 67
+The axiom audit imports every proof module and excludes Challenge.
+Challenge transitive source closure 2669 files including Lean core
+Checked against local Git objects using PalomarSubmission.audit_challenge_sources
+{"dependencies": [{"provenance": "allowlisted", "repository": "leanprover-community/mathlib4"}], "source_count": 2669, "trust_level": "high", "untrusted_sources": []}
+This local check uses the installed Mathlib tag. Registry verification of canonical remote history is separate.

@@ -1,0 +1,160 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Independent cuts and linear orders"
+  description: >-
+    Every unstable NIP theory interprets an infinite linear order. In a
+    countably saturated model, every unstable definable set carries a
+    definable total preorder with infinitely many classes. The only extra
+    parameters needed are finitely many points of the set. This also
+    holds for sets presented as definable quotients. A separate result
+    yields independent cuts and an unstable semi-equation by inclusion
+    of column traces when every pair admits all four directions.
+  authors: ["Artem Chernikov"]
+  responsible_maintainers: ["Artem Chernikov"]
+  license: "Apache-2.0"
+
+repository:
+  role: substantive-development
+
+classification:
+  arxiv: ["math.LO"]
+  msc2020: ["03C45", "03B35"]
+
+sources:
+  - title: "Independent cuts and linear orders"
+    type: paper
+    relationship: formalizes
+    id: "sha256:0dcc04375de86c5fcd76e15fd8e8d521912ea60738602da3c93d2ae55756c458"
+    location: "Theorem 1.1, Sections 2–6 and the final paragraph of the December 22, 2026 draft"
+    note: >-
+      The digest identifies the unpublished LaTeX source, which has no
+      byline. Earlier drafts of the same argument informed the direct
+      proof of the rectangle lemma.
+  - title: "Type decomposition in NIP theories"
+    authors: ["Pierre Simon"]
+    type: paper
+    relationship: background
+    id: "https://arxiv.org/abs/1604.03841"
+    location: "Proposition 4.7"
+    note: >-
+      The manuscript uses a domination result here. The development proves
+      the required special case directly by an alternation argument.
+
+related_formalizations:
+  - id: "906f8bdd146fd288a5e1b2375b29cf7de3d63db8"
+    relationship: adapts
+    note: >-
+      The ultrapower construction follows Cuts/Compact.lean in the local
+      snapshot of Simplicity and cuts in indiscernible sequences by Artem
+      Chernikov. See NOTICE for the earlier source of that construction.
+
+status:
+  scope: >-
+    Both assertions of Theorem 1.1 are proved, including a formulation for
+    quotients with parameters from the quotient itself. The actual linear
+    order on equivalence classes and the final parameter-free partial
+    order with stable incomparability are also proved. Theorems 4.1 and
+    6.2 are proved in the saturated NIP binary reduct. This includes the
+    sharp direction count, independent rational cuts, nested factors and
+    the breadth bound. The four-direction consequence is transferred to
+    a relation on an ambient definable set. General domination and auxiliary
+    results beyond the versions used here are outside the claimed scope.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+
+automation:
+  methods:
+    - method: agent
+      models: ["OpenAI GPT-6 (Codex)", "OpenAI GPT-6.2 (Codex)"]
+      framework: "Codex"
+      tool_setup: "Lean 4.35.0, Mathlib, Lake Comparator, shell tools and Python"
+      cost:
+        wall_time: "Not tracked"
+        spend_usd: "Not tracked"
+        hardware: "Local macOS development and verification"
+      prompting_notes: >-
+        The requester specified the manuscript and asked for the existing
+        Lean formalization to be completed for Palomar.
+  spend_usd: "Not tracked"
+  notes: >-
+    Codex assisted with the manuscript and wrote the Lean development,
+    proof repairs, documentation and local checks. The earlier project
+    metadata identifies GPT-6.2 for the initial development. GPT-6 completed
+    the proof and prepared this package. The requester supplied the
+    formalization authorship and maintenance information.
+
+fidelity:
+  divergences: >-
+    Mathlib models are single-sorted. Definable sets use finite tuples
+    over a set of real parameters. An imaginary sort is presented by a
+    surjection from a definable set with definable kernel. Original
+    imaginary parameters can be given by a nonempty set of representatives
+    of a finite tuple. The family defining the order is invariant under
+    changes of representatives of the original parameters, its arguments
+    and all additional parameters. The local hypothesis is
+    realization of countably many finitely satisfiable definable conditions.
+    Instability and NIP use finite patterns. The interpretation is witnessed
+    in one model, with a strict natural-number chain. The proof works with a
+    countable binary reduct, finite satisfiability and a direct argument
+    for products of cuts. The underlying theory-level result also works
+    without completeness. The direction theorem uses finite systems for
+    one binary relation. The four-direction hypothesis in the last target
+    quantifies over countable intersections of definable domains and
+    countable families of definable row equivalences. The nested factors
+    need not be definable.
+
+review:
+  status: "agent-reviewed"
+  reviewers: []
+  notes: >-
+    The statements, quantifiers and parameter restrictions were checked
+    against the manuscript. The proof was checked locally with Lean and
+    the bundled Comparator. No independent human review of this Lean
+    formalization has been recorded.
+
+alignment:
+  namespace: NIPOrders
+  statements:
+    - source: "Theorem 1.1, first assertion"
+      lean: "NIPOrders.unstable_nip_interprets_order"
+      module: Solution
+      status: proved
+      note: "A definable total preorder on a definable domain has an infinite strict chain."
+    - source: "Theorem 1.1, second assertion"
+      lean: "NIPOrders.unstable_definable_set_has_order"
+      module: Solution
+      status: proved
+      note: "The order is on the entire given set. Only finitely many tuples from it are added."
+    - source: "Theorem 1.1, second assertion with imaginaries"
+      lean: "NIPOrders.unstable_quotient_has_order"
+      module: Solution
+      status: proved
+      note: "The order is a member of a uniformly definable family on the presented quotient."
+    - source: "Theorem 1.1, second assertion with imaginary base parameters"
+      lean: "NIPOrders.unstable_quotient_over_imaginaries"
+      module: Solution
+      status: proved
+      note: "Uniformity over all representatives of the original base is preserved."
+    - source: "Theorem 1.1 and the sentence on mutual comparison preceding it"
+      lean: "NIPOrders.unstable_nip_ordered_quotient"
+      module: Solution
+      status: proved
+      note: "An infinite linearly ordered type has definable equality and comparison on representatives."
+    - source: "Final paragraph of Section 6"
+      lean: "NIPOrders.unstable_nip_parameter_free_order"
+      module: Solution
+      status: proved
+      note: "One parameter-free formula defines the order and its incomparability has no order property."
+    - source: "Abstract and Theorems 4.1 and 6.2"
+      lean: "NIPOrders.unstable_trace_inclusion"
+      module: Solution
+      status: proved
+      note: >-
+        Under the four-direction hypothesis a positive d below the VC
+        dimension gives d + 1 independent cuts and an unstable trace
+        inclusion relation of breadth at most d on a definable rectangle.
+
+acknowledgements: "The Lean and Mathlib communities and the Palomar Registry."

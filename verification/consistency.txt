@@ -1,0 +1,6 @@
+67 Lean files, 21296 lines, 9 pinned dependencies.
+7 matching theorem statements and identical shared definitions.
+Library audit passed for 65 modules and 2522 exported declarations.
+All 88 axiom reports use only the standard axioms.
+Comparator exported all 7 targets and all 6 kernels accepted.
+Local run only. Comparator sandbox was disabled.

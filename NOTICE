@@ -1,0 +1,6 @@
+The ultrapower formulation in NIPOrders/Compactness.lean follows the
+construction in Cuts/Compact.lean from the related Lean formalization
+of Simplicity and cuts in indiscernible sequences (Artem Chernikov,
+Apache-2.0, local snapshot 906f8bdd146fd288a5e1b2375b29cf7de3d63db8),
+itself adapted from Finite multiplicity and Kueker's conjecture
+(Artem Chernikov, Yatir Halevi and Itay Kaplan).

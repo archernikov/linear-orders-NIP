@@ -1,0 +1,32 @@
+WARNING: Sandbox disabled, this run is not trustworthy.
+Resolving dependencies
+Building Challenge
+⚠ [1093/1094] Replayed Challenge
+warning: Challenge.lean:187:8: declaration uses `sorry`
+warning: Challenge.lean:196:8: declaration uses `sorry`
+warning: Challenge.lean:208:8: declaration uses `sorry`
+warning: Challenge.lean:219:8: declaration uses `sorry`
+warning: Challenge.lean:230:8: declaration uses `sorry`
+warning: Challenge.lean:243:8: declaration uses `sorry`
+warning: Challenge.lean:255:8: declaration uses `sorry`
+Build completed successfully (1094 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, NIPOrders.unstable_nip_interprets_order, NIPOrders.unstable_definable_set_has_order, NIPOrders.unstable_quotient_has_order, NIPOrders.unstable_quotient_over_imaginaries, NIPOrders.unstable_nip_ordered_quotient, NIPOrders.unstable_nip_parameter_free_order, NIPOrders.unstable_trace_inclusion, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Challenge
+Building Solution
+Build completed successfully (1242 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, NIPOrders.unstable_nip_interprets_order, NIPOrders.unstable_definable_set_has_order, NIPOrders.unstable_quotient_has_order, NIPOrders.unstable_quotient_over_imaginaries, NIPOrders.unstable_nip_ordered_quotient, NIPOrders.unstable_nip_parameter_free_order, NIPOrders.unstable_trace_inclusion, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Solution
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 14545 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: accepted 14548 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: accepted 14548 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!
